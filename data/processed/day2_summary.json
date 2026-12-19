@@ -1,0 +1,34 @@
+{
+  "cases": 1000,
+  "events": 4733,
+  "variants": 20,
+  "top3_variant_coverage": 0.751,
+  "variants_for_80pct_coverage": 4,
+  "median_cycle_hr": 3.9984722222222224,
+  "mean_cycle_hr": 5.8910425,
+  "p90_cycle_hr": 11.499305555555557,
+  "share_of_cycle_time_waiting": 0.6563480817604769,
+  "rework_case_share": 0.165,
+  "manual_review_share": 0.315,
+  "top_bottleneck_edge": {
+    "source": "Request Missing Documents",
+    "target": "Document Verification",
+    "frequency": 221,
+    "mean_wait_min": 341.95980392156866,
+    "share_of_all_waiting": 0.325753961947943
+  },
+  "conformance": {
+    "policy_model": "->( 'Application Received', *( 'Document Verification', 'Request Missing Documents' ), 'Risk Assessment', X( tau, 'Manual Review' ), X( 'Approval', 'Rejection' ) )",
+    "cases": 1000,
+    "fully_conforming_cases": 976,
+    "deviating_cases": 24,
+    "pct_fitting_traces": 97.6,
+    "avg_trace_fitness": 0.9966785714285715,
+    "log_fitness": 0.9972439912516746,
+    "precision": 0.998776459072556,
+    "deviation_types": {
+      "Document Verification": 18,
+      "Risk Assessment": 6
+    }
+  }
+}
