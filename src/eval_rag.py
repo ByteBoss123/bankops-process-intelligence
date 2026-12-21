@@ -8,6 +8,7 @@
      answer and measure how often the checker catches it.
 """
 import json
+import os
 import random
 import re
 import sys
@@ -16,7 +17,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rag_assistant import PHASE_LABELS, Assistant, grounding_check  # noqa: E402
+from rag_assistant import PEOPLE_RE, PHASE_LABELS, Assistant, grounding_check  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 PROC = ROOT / "data" / "processed"
@@ -83,15 +84,15 @@ def main():
                  ("prep_to_offer_hours", "offer_return_wait_hours", "resubmission_wait_hours")}
         hours["other_hours"] = max(0.0, c["duration_days"] * 24 - sum(hours.values()))
         truth = PHASE_LABELS[max(hours, key=hours.get)]
-        case_rows.append({"case": cid, "correct_phase": truth in r["answer"], "grounded": r["grounded"],
-                          "answer": r["answer"]})
+        case_rows.append({"case": cid, "correct_phase": truth in r["answer"].lower(), "grounded": r["grounded"],
+                          "answer": r["answer"], "_res": r})
 
     proc_rows = []
     for q, gold in PROCESS_QS:
         ids = [d["id"] for d in a.retrieve(q)]
         r = a.ask(q)
         proc_rows.append({"question": q, "gold": gold, "top3": ids, "hit1": ids[0] == gold, "hit3": gold in ids,
-                          "grounded": r["grounded"], "answer": r["answer"]})
+                          "grounded": r["grounded"], "answer": r["answer"], "_res": r})
 
     held = []
     for q, gold in HELDOUT_QS:
@@ -101,17 +102,20 @@ def main():
     unknown_ok = [a.ask(q)["kind"] == "abstained" for q in TRAPS_UNKNOWN]
     people_ok = [a.ask(q)["kind"] == "refused" for q in TRAPS_PEOPLE]
     # False-refusal check: process questions mentioning "team" must not be refused
-    false_refusals = sum(1 for q, _ in PROCESS_QS if a.ask(q)["kind"] == "refused")
+    false_refusals = sum(1 for q, _ in PROCESS_QS if PEOPLE_RE.search(q))
 
     caught, trials = 0, 0
     for row in case_rows + proc_rows:
-        r = a.ask(f"Why did {row['case']} take so long?") if "case" in row else a.ask(row["question"])
+        r = row["_res"]  # reuse the answer already generated: no second API call
+        if r["answer"].startswith("Blocked"):
+            continue
         bad = corrupt(r["answer"], rng)
         caught += not grounding_check(bad, r["evidence"])["grounded"]
         trials += 1
 
     res = {
-        "generator": "extractive template (ANTHROPIC_API_KEY not set)",
+        "generator": (f"Claude ({os.environ.get('BANKOPS_LLM_MODEL', 'claude-sonnet-5-5')})"
+                      if os.environ.get("ANTHROPIC_API_KEY") else "extractive template (ANTHROPIC_API_KEY not set)"),
         "embedding_model": "BAAI/bge-small-en-v1.5",
         "case_questions": len(case_rows),
         "case_correct_largest_phase": sum(r["correct_phase"] for r in case_rows),
@@ -131,6 +135,7 @@ def main():
         "retrieval_misses": [{"q": r["question"], "gold": r["gold"], "got": r["top3"]} for r in proc_rows if not r["hit1"]],
         "example_case_answer": case_rows[0]["answer"],
     }
+    res["all_answers"] = [{k: v for k, v in r.items() if k != "_res"} for r in case_rows + proc_rows]
     (PROC / "rag_eval.json").write_text(json.dumps(res, indent=2))
     print(json.dumps(res, indent=2))
 

@@ -82,5 +82,343 @@
       ]
     }
   ],
-  "example_case_answer": "It took 40.8 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (422.2 h, 43% of elapsed time). [case:Application_1582681038]"
+  "example_case_answer": "It took 40.8 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (422.2 h, 43% of elapsed time). [case:Application_1582681038]",
+  "all_answers": [
+    {
+      "case": "Application_1582681038",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 40.8 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (422.2 h, 43% of elapsed time). [case:Application_1582681038]"
+    },
+    {
+      "case": "Application_72110147",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 36.5 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (429.3 h, 49% of elapsed time). [case:Application_72110147]"
+    },
+    {
+      "case": "Application_1739369075",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 32.4 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (386.2 h, 50% of elapsed time). [case:Application_1739369075]"
+    },
+    {
+      "case": "Application_2050505348",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 33.9 days, longer than the 14.8-day median for its outcome. The largest phase was waiting for resubmitted documents (483.7 h, 59% of elapsed time). [case:Application_2050505348]"
+    },
+    {
+      "case": "Application_204143979",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 33.6 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (552.6 h, 68% of elapsed time). [case:Application_204143979]"
+    },
+    {
+      "case": "Application_295469559",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 34.9 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (428.4 h, 51% of elapsed time). [case:Application_295469559]"
+    },
+    {
+      "case": "Application_1955133403",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 37.0 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (734.0 h, 83% of elapsed time). [case:Application_1955133403]"
+    },
+    {
+      "case": "Application_251968852",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 34.0 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (497.5 h, 61% of elapsed time). [case:Application_251968852]"
+    },
+    {
+      "case": "Application_1357817431",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 33.0 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (354.4 h, 45% of elapsed time). [case:Application_1357817431]"
+    },
+    {
+      "case": "Application_1867218103",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 41.8 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (472.2 h, 47% of elapsed time). [case:Application_1867218103]"
+    },
+    {
+      "case": "Application_792000013",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 37.8 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (715.8 h, 79% of elapsed time). [case:Application_792000013]"
+    },
+    {
+      "case": "Application_288925921",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 35.7 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (534.2 h, 62% of elapsed time). [case:Application_288925921]"
+    },
+    {
+      "case": "Application_32426870",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 49.0 days, longer than the 14.8-day median for its outcome. The largest phase was waiting for resubmitted documents (670.3 h, 57% of elapsed time). [case:Application_32426870]"
+    },
+    {
+      "case": "Application_454064051",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 32.8 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (668.1 h, 85% of elapsed time). [case:Application_454064051]"
+    },
+    {
+      "case": "Application_467923582",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 45.0 days, longer than the 14.8-day median for its outcome. The largest phase was application to first offer (510.7 h, 47% of elapsed time). [case:Application_467923582]"
+    },
+    {
+      "case": "Application_1002129113",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 44.5 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (647.9 h, 61% of elapsed time). [case:Application_1002129113]"
+    },
+    {
+      "case": "Application_1393455197",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 42.8 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (482.8 h, 47% of elapsed time). [case:Application_1393455197]"
+    },
+    {
+      "case": "Application_749276759",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 61.8 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (816.5 h, 55% of elapsed time). [case:Application_749276759]"
+    },
+    {
+      "case": "Application_1893221184",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 34.5 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (480.5 h, 58% of elapsed time). [case:Application_1893221184]"
+    },
+    {
+      "case": "Application_427281832",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 32.7 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (472.6 h, 60% of elapsed time). [case:Application_427281832]"
+    },
+    {
+      "case": "Application_574438686",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 34.6 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (329.5 h, 40% of elapsed time). [case:Application_574438686]"
+    },
+    {
+      "case": "Application_2097070102",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 31.7 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (525.2 h, 69% of elapsed time). [case:Application_2097070102]"
+    },
+    {
+      "case": "Application_314381994",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 33.6 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (617.0 h, 76% of elapsed time). [case:Application_314381994]"
+    },
+    {
+      "case": "Application_536370272",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 33.0 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (427.5 h, 54% of elapsed time). [case:Application_536370272]"
+    },
+    {
+      "case": "Application_432952688",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 44.6 days, longer than the 14.8-day median for its outcome. The largest phase was application to first offer (690.8 h, 65% of elapsed time). [case:Application_432952688]"
+    },
+    {
+      "case": "Application_908229321",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 33.6 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (471.2 h, 58% of elapsed time). [case:Application_908229321]"
+    },
+    {
+      "case": "Application_2030869901",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 33.0 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (305.1 h, 39% of elapsed time). [case:Application_2030869901]"
+    },
+    {
+      "case": "Application_832770467",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 40.7 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (482.5 h, 49% of elapsed time). [case:Application_832770467]"
+    },
+    {
+      "case": "Application_1321545538",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 31.9 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (336.2 h, 44% of elapsed time). [case:Application_1321545538]"
+    },
+    {
+      "case": "Application_956076909",
+      "correct_phase": true,
+      "grounded": true,
+      "answer": "It took 55.5 days, longer than the 14.8-day median for its outcome. The largest phase was offer sent until logged as returned (668.0 h, 50% of elapsed time). [case:Application_956076909]"
+    },
+    {
+      "question": "How much of the elapsed time is people actually working on the file?",
+      "gold": "time_split",
+      "top3": [
+        "simulation",
+        "time_split",
+        "rework"
+      ],
+      "hit1": false,
+      "hit3": true,
+      "grounded": true,
+      "answer": "A SimPy model of validation (16.32 jobs per working hour, mean hands-on time 0.237 h) shows waits rising non-linearly with utilisation. 43.7% of validations are repeat passes, so halving incomplete files saves little at low utilisation but hours at high utilisation. [simulation]"
+    },
+    {
+      "question": "Where does most of the waiting happen for loans that get paid out?",
+      "gold": "time_split",
+      "top3": [
+        "outcomes",
+        "time_split",
+        "capacity"
+      ],
+      "hit1": false,
+      "hit3": true,
+      "grounded": true,
+      "answer": "Of 31509 loan applications, 17228 were funded, 10431 cancelled, 3752 denied and 98 still open at the end of the log. Median days to outcome: funded 14.82, denied 14.09, cancelled 31.61 (cancellations cluster near 30 days, consistent with offers expiring). [outcomes]"
+    },
+    {
+      "question": "What fraction of loan requests have to send documents again?",
+      "gold": "rework",
+      "top3": [
+        "outcomes",
+        "time_split",
+        "rework"
+      ],
+      "hit1": false,
+      "hit3": true,
+      "grounded": true,
+      "answer": "Of 31509 loan applications, 17228 were funded, 10431 cancelled, 3752 denied and 98 still open at the end of the log. Median days to outcome: funded 14.82, denied 14.09, cancelled 31.61 (cancellations cluster near 30 days, consistent with offers expiring). [outcomes]"
+    },
+    {
+      "question": "How many applications end up approved versus turned down or dropped?",
+      "gold": "outcomes",
+      "top3": [
+        "outcomes",
+        "variants",
+        "rework"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "grounded": true,
+      "answer": "Of 31509 loan applications, 17228 were funded, 10431 cancelled, 3752 denied and 98 still open at the end of the log. Median days to outcome: funded 14.82, denied 14.09, cancelled 31.61 (cancellations cluster near 30 days, consistent with offers expiring). [outcomes]"
+    },
+    {
+      "question": "How much longer does a case take when paperwork is missing, after controlling for loan type?",
+      "gold": "regression",
+      "top3": [
+        "regression",
+        "measurement",
+        "outcomes"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "grounded": true,
+      "answer": "OLS on log duration of 14776 funded cases (HC3 errors, R2 0.2327): one incomplete-files round adds 26.2% (naive estimate 31.7%), two or more rounds add 66.0%. Explained variance lost when dropping each explanation: customer completeness 0.0834, product mix 0.0632, bank capacity 0.0004. [regression]"
+    },
+    {
+      "question": "Is the team understaffed? Does a bigger backlog slow things down?",
+      "gold": "capacity",
+      "top3": [
+        "capacity",
+        "simulation",
+        "load_shock"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "grounded": true,
+      "answer": "Bank capacity evidence is weak: 0.95% longer per 100 extra open cases in OLS, but 0.18% and not significant (p 0.61) in median regression. On the bank-side completion queue, waits rise 2.4% per 100 open cases, without a monotonic pattern across load deciles. [capacity]"
+    },
+    {
+      "question": "What happened when application volume surged in mid-2016?",
+      "gold": "load_shock",
+      "top3": [
+        "load_shock",
+        "rework",
+        "time_split"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "grounded": true,
+      "answer": "After applications jumped in June 2016, funded cases without rework became 15.41% slower; cases with rework were not hit harder (difference-in-differences -3.94%, 95% CI -11.44 to 4.18). The slowdown also overlaps summer holidays, so it is not attributed to load alone. [load_shock]"
+    },
+    {
+      "question": "How long would we need to run an experiment on a document checklist?",
+      "gold": "ab_test",
+      "top3": [
+        "ab_test",
+        "simulation",
+        "conformance"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "grounded": true,
+      "answer": "Planned A/B test of an intake completeness checklist: rework rate -2 pp needs 9764 per arm (~31.5 weeks); rework rate -5 pp needs 1554 per arm (~5.0 weeks); rework rate -10 pp needs 383 per arm (~1.2 weeks); funded-case duration -3% needs 11737 per arm (~37.9 weeks); funded-case duration -5% needs 4140 per arm (~13.4 weeks); funded-case duration -10% needs 983 per arm (~3.2 weeks). Rework rate is the faster primary metric. [ab_test]"
+    },
+    {
+      "question": "What does the queueing model say about busy periods?",
+      "gold": "simulation",
+      "top3": [
+        "simulation",
+        "capacity",
+        "load_shock"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "grounded": true,
+      "answer": "A SimPy model of validation (16.32 jobs per working hour, mean hands-on time 0.237 h) shows waits rising non-linearly with utilisation. 43.7% of validations are repeat passes, so halving incomplete files saves little at low utilisation but hours at high utilisation. [simulation]"
+    },
+    {
+      "question": "How closely do real cases follow the intended single-pass process?",
+      "gold": "conformance",
+      "top3": [
+        "conformance",
+        "measurement",
+        "variants"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "grounded": true,
+      "answer": "Against a reference process with one validation pass, token-replay fitness is 0.9335 and 62.05% of closed cases fit exactly. 14958 of the 15237 non-fitting cases are incomplete-files loops. [conformance]"
+    },
+    {
+      "question": "How many different routes do applications take through the process?",
+      "gold": "variants",
+      "top3": [
+        "variants",
+        "rework",
+        "outcomes"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "grounded": true,
+      "answer": "There are 102 distinct application-level paths; the top 5 cover 53.5% of cases. The most common path is an offer that is never returned and ends cancelled. [variants]"
+    },
+    {
+      "question": "Can we trust the timestamp for when the customer sends the offer back?",
+      "gold": "measurement",
+      "top3": [
+        "measurement",
+        "time_split",
+        "outcomes"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "grounded": true,
+      "answer": "68.9% of 'offer returned' events are logged within 60 seconds of a validation pick-up, so the offer-return phase mixes customer time with bank intake backlog. Case duration correlates only 0.269 (Spearman) with hands-on bank work. [measurement]"
+    }
+  ]
 }

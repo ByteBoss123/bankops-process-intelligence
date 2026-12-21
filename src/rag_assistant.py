@@ -171,7 +171,11 @@ class Assistant:
             docs = [card]
         else:
             docs = self.retrieve(question)
-        answer = generate(question, docs)
+        try:
+            answer = generate(question, docs)
+        except Exception as exc:  # API errors are reported, never silently replaced
+            return {"answer": f"Blocked: generation failed ({type(exc).__name__}: {exc})", "kind": "error",
+                    "sources": [d["id"] for d in docs], "grounded": False, "evidence": docs}
         check = grounding_check(answer, docs)
         if not check["grounded"]:
             answer = "Blocked: the draft answer contained claims not found in the evidence."
@@ -201,8 +205,10 @@ def llm_answer(question, docs):  # pragma: no cover - needs an API key
     evidence = "\n".join(f"[{d['id']}] {d['text']}" for d in docs)
     msg = anthropic.Anthropic().messages.create(
         model=os.environ.get("BANKOPS_LLM_MODEL", "claude-sonnet-5-5"), max_tokens=400,
-        system="Answer only from the evidence. Use numbers exactly as written there. Cite card ids in "
-               "square brackets. If the evidence does not answer the question, say so.",
+        system="Answer in 2-3 sentences, only from the evidence. Copy every number exactly as written in the "
+               "evidence; do not compute new numbers. For a case, name its largest phase using the phase name as "
+               "written. Cite card ids in square brackets, e.g. [time_split]. If the evidence does not answer "
+               "the question, say so.",
         messages=[{"role": "user", "content": f"Evidence:\n{evidence}\n\nQuestion: {question}"}])
     return msg.content[0].text
 
