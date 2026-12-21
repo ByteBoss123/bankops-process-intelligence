@@ -9,13 +9,15 @@ import zipfile
 from pathlib import Path
 from xml.sax.saxutils import escape
 
+import pandas as pd
+
 ROOT = Path(__file__).resolve().parents[1]
 CSV = ROOT / "data" / "tableau_public" / "bankops_dashboard.csv"
 OUT = ROOT / "reports" / "BankOps_Dashboard.twbx"
 TWB_NAME = "BankOps_Dashboard.twb"
 DS = "federated.bankops0dashboard0data01"
 CONN = "textscan.bankops0csv0connection01"
-COLS = [("Chart", "string"), ("Label", "string"), ("Group", "string"), ("Month", "date"),
+COLS = [("Chart", "string"), ("Label", "string"), ("Group", "string"), ("Month", "string"),
         ("Value", "real"), ("CI_Low", "real"), ("CI_High", "real")]
 
 
@@ -67,7 +69,7 @@ def datasource():
       </connection>
       <aliases enabled='yes' />
 {chr(10).join(roles)}
-      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' measure-ordering='alphabetic' measure-percentage='0.4' show-structure='true' />
     </datasource>"""
 
 
@@ -138,7 +140,7 @@ def main():
     group = ci("Group", "None", "nk", "none")
     value_sum = ci("Value", "Sum", "qk", "sum")
     value_avg = ci("Value", "Avg", "qk", "avg")
-    month = ci("Month", "TruncMonth", "qk", "tmn")
+    month = ci("Month", "None", "nk", "none")
     sheets = [
         ("Where the time goes", "Phases", label, value_sum, "Bar", None,
          "Funded loans: share of elapsed time by phase (%)"),
@@ -226,7 +228,9 @@ def main():
     (OUT.parent / TWB_NAME).write_text(twb, encoding="utf-8")
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr(TWB_NAME, twb)
-        z.write(CSV, "Data/tableau_public/bankops_dashboard.csv")
+        df = pd.read_csv(CSV, dtype=str)
+        df["Month"] = df["Month"].str[:7]  # "2016-01": a plain text month, no date derivation needed
+        z.writestr("Data/tableau_public/bankops_dashboard.csv", df.to_csv(index=False))
     print(f"Wrote {OUT}")
 
 
