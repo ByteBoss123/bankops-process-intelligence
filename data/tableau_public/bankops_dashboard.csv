@@ -1,0 +1,44 @@
+Chart,Label,Group,Month,Value,CI_Low,CI_High
+Monthly,No rework,,2016-01-01,9.7989,,
+Monthly,With rework,,2016-01-01,14.8955,,
+Monthly,No rework,,2016-02-01,10.7198,,
+Monthly,With rework,,2016-02-01,15.9256,,
+Monthly,No rework,,2016-03-01,11.0627,,
+Monthly,With rework,,2016-03-01,14.844,,
+Monthly,No rework,,2016-04-01,10.91,,
+Monthly,With rework,,2016-04-01,16.6355,,
+Monthly,No rework,,2016-05-01,10.6925,,
+Monthly,With rework,,2016-05-01,14.5004,,
+Monthly,No rework,,2016-06-01,11.5834,,
+Monthly,With rework,,2016-06-01,17.8723,,
+Monthly,No rework,,2016-07-01,12.9053,,
+Monthly,With rework,,2016-07-01,17.1228,,
+Monthly,No rework,,2016-08-01,12.7335,,
+Monthly,With rework,,2016-08-01,18.8803,,
+Monthly,No rework,,2016-09-01,12.8871,,
+Monthly,With rework,,2016-09-01,18.6179,,
+Monthly,No rework,,2016-10-01,10.2313,,
+Monthly,With rework,,2016-10-01,17.0743,,
+Monthly,No rework,,2016-11-01,11.5928,,
+Monthly,With rework,,2016-11-01,16.6162,,
+Monthly,No rework,,2016-12-01,9.9451,,
+Monthly,With rework,,2016-12-01,14.872,,
+Phases,Application to first offer,,,7.78,,
+Phases,Offer sent until logged returned,,,54.46,,
+Phases,Waiting for resubmitted documents,,,13.12,,
+Phases,Validation to decision,,,24.63,,
+Phases,Hands-on bank work (overlaps),,,0.21,,
+Drivers,1 incomplete-files round,H1 Incomplete files,,26.16,23.41,28.972
+Drivers,2+ incomplete-files rounds,H1 Incomplete files,,65.975,61.961,70.088
+Drivers,Goal: existing loan takeover,H3 Product mix,,22.673,19.737,25.682
+Drivers,Goal: home improvement,H3 Product mix,,19.012,16.484,21.595
+Drivers,Goal: other,H3 Product mix,,5.87,2.531,9.318
+Drivers,Goal: other (explained),H3 Product mix,,12.791,9.423,16.262
+Drivers,Goal: remaining debt home,H3 Product mix,,45.804,37.287,54.849
+Drivers,Goal: unknown,H3 Product mix,,-3.077,-8.852,3.063
+Drivers,New credit (vs limit raise),H3 Product mix,,-0.285,-4.037,3.614
+Drivers,+100 open cases (capacity),H2 Capacity,,0.947,0.301,1.597
+Drivers,log requested amount,H3 Product mix,,0.642,0.226,1.059
+Drivers,Multiple offers,H3 Product mix,,28.314,25.83,30.847
+Drivers,Submitted online,Other,,12.374,9.688,15.127
+Drivers,Fraud check,Other,,14.973,3.309,27.955

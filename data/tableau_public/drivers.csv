@@ -1,0 +1,15 @@
+Driver,Hypothesis,Pct_Effect,CI_Low,CI_High,P_Value
+1 incomplete-files round,H1 Incomplete files,26.16,23.41,28.972,0.0
+2+ incomplete-files rounds,H1 Incomplete files,65.975,61.961,70.088,0.0
+Goal: existing loan takeover,H3 Product mix,22.673,19.737,25.682,0.0
+Goal: home improvement,H3 Product mix,19.012,16.484,21.595,0.0
+Goal: other,H3 Product mix,5.87,2.531,9.318,0.0
+Goal: other (explained),H3 Product mix,12.791,9.423,16.262,0.0
+Goal: remaining debt home,H3 Product mix,45.804,37.287,54.849,0.0
+Goal: unknown,H3 Product mix,-3.077,-8.852,3.063,0.319
+New credit (vs limit raise),H3 Product mix,-0.285,-4.037,3.614,0.884
++100 open cases (capacity),H2 Capacity,0.947,0.301,1.597,0.004
+log requested amount,H3 Product mix,0.642,0.226,1.059,0.002
+Multiple offers,H3 Product mix,28.314,25.83,30.847,0.0
+Submitted online,Other,12.374,9.688,15.127,0.0
+Fraud check,Other,14.973,3.309,27.955,0.011
