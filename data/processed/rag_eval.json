@@ -1,0 +1,86 @@
+{
+  "generator": "extractive template (ANTHROPIC_API_KEY not set)",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "case_questions": 30,
+  "case_correct_largest_phase": 30,
+  "case_answers_grounded": 30,
+  "process_questions": 12,
+  "retrieval_hit_at_1": 9,
+  "retrieval_hit_at_3": 12,
+  "process_answers_grounded": 12,
+  "heldout_questions": 12,
+  "heldout_hit_at_1": 8,
+  "heldout_hit_at_3": 10,
+  "heldout_misses": [
+    {
+      "q": "How often does the bank have to chase customers for missing paperwork?",
+      "gold": "rework",
+      "got": [
+        "time_split",
+        "measurement",
+        "regression"
+      ]
+    },
+    {
+      "q": "Controlling for other factors, what is the effect of an incomplete file on turnaround?",
+      "gold": "regression",
+      "got": [
+        "rework",
+        "regression",
+        "capacity"
+      ]
+    },
+    {
+      "q": "Would hiring more validators speed things up based on the evidence?",
+      "gold": "capacity",
+      "got": [
+        "simulation",
+        "capacity",
+        "ab_test"
+      ]
+    },
+    {
+      "q": "How many applications per group would a randomized trial need?",
+      "gold": "ab_test",
+      "got": [
+        "rework",
+        "variants",
+        "outcomes"
+      ]
+    }
+  ],
+  "unknown_case_abstained": "5/5",
+  "employee_ranking_refused": "5/5",
+  "false_refusals_on_process_questions": 0,
+  "corrupted_answers_caught": "42/42",
+  "retrieval_misses": [
+    {
+      "q": "How much of the elapsed time is people actually working on the file?",
+      "gold": "time_split",
+      "got": [
+        "simulation",
+        "time_split",
+        "rework"
+      ]
+    },
+    {
+      "q": "Where does most of the waiting happen for loans that get paid out?",
+      "gold": "time_split",
+      "got": [
+        "outcomes",
+        "time_split",
+        "capacity"
+      ]
+    },
+    {
+      "q": "What fraction of loan requests have to send documents again?",
+      "gold": "rework",
+      "got": [
+        "outcomes",
+        "time_split",
+        "rework"
+      ]
+    }
+  ],
+  "example_case_answer": "It took 40.8 days, longer than the 14.8-day median for its outcome. The largest phase was validation and decision (422.2 h, 43% of elapsed time). [case:Application_1582681038]"
+}

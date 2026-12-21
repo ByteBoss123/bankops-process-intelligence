@@ -1,0 +1,1001 @@
+case_id,alignment_fitness,alignment_cost,conforms,rework,variant
+A0001,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0002,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0003,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0004,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0005,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0006,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0007,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0008,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0009,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0010,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0011,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0012,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0013,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Rejection
+A0014,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0015,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0016,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0017,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0018,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0019,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0020,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0021,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0022,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0023,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0024,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0025,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0026,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0027,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0028,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0029,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0030,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0031,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0032,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0033,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0034,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0035,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0036,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0037,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0038,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0039,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0040,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0041,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0042,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0043,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0044,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0045,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0046,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0047,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0048,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0049,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0050,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0051,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0052,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0053,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0054,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0055,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0056,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0057,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0058,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0059,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0060,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0061,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0062,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0063,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0064,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0065,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0066,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0067,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0068,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0069,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0070,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0071,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0072,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0073,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0074,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0075,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0076,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0077,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0078,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0079,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0080,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0081,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0082,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0083,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0084,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0085,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0086,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0087,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0088,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0089,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0090,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0091,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0092,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0093,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0094,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0095,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0096,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0097,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0098,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0099,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0100,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0101,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0102,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0103,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0104,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0105,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0106,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0107,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0108,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0109,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0110,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0111,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0112,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0113,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0114,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0115,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0116,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0117,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0118,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Rejection
+A0119,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0120,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0121,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0122,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0123,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0124,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0125,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0126,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Rejection
+A0127,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0128,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0129,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0130,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0131,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0132,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0133,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0134,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0135,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0136,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0137,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0138,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0139,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0140,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0141,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0142,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0143,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0144,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0145,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0146,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0147,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0148,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0149,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0150,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0151,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0152,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0153,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0154,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0155,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0156,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0157,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0158,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0159,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0160,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0161,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0162,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0163,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0164,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0165,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0166,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0167,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0168,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0169,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0170,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0171,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0172,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0173,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0174,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0175,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0176,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0177,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0178,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0179,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0180,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0181,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0182,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0183,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0184,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0185,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0186,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0187,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0188,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0189,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0190,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0191,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0192,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0193,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0194,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0195,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0196,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0197,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0198,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0199,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0200,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0201,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0202,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0203,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0204,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0205,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0206,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0207,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0208,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0209,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0210,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0211,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0212,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0213,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0214,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Rejection
+A0215,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0216,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0217,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0218,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0219,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0220,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0221,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0222,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0223,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0224,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0225,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0226,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0227,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0228,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0229,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0230,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0231,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0232,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0233,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0234,0.5714285714285714,60001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0235,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0236,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0237,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0238,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0239,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0240,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0241,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0242,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0243,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0244,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0245,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0246,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0247,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0248,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0249,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0250,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0251,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Rejection
+A0252,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0253,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0254,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0255,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0256,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0257,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0258,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0259,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0260,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0261,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0262,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0263,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0264,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0265,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0266,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0267,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0268,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0269,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0270,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0271,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0272,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Rejection
+A0273,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0274,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0275,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0276,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0277,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0278,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0279,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0280,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0281,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0282,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0283,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0284,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0285,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0286,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0287,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0288,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0289,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0290,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0291,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0292,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0293,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0294,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0295,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0296,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0297,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0298,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0299,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0300,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0301,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0302,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0303,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0304,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0305,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0306,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0307,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0308,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0309,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0310,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0311,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0312,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0313,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0314,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0315,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0316,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0317,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0318,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0319,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0320,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0321,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0322,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0323,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0324,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0325,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0326,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0327,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0328,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0329,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0330,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0331,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0332,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0333,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0334,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0335,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0336,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0337,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0338,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0339,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0340,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0341,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0342,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0343,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0344,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0345,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0346,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0347,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0348,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0349,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0350,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0351,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0352,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0353,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0354,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0355,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0356,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0357,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0358,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0359,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0360,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0361,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0362,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0363,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0364,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0365,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0366,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0367,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0368,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0369,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0370,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0371,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0372,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0373,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0374,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0375,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0376,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0377,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0378,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0379,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0380,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0381,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0382,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0383,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0384,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0385,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0386,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0387,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0388,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0389,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0390,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0391,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0392,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0393,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0394,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0395,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0396,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0397,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0398,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0399,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0400,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0401,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0402,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0403,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0404,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0405,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0406,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0407,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0408,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0409,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0410,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0411,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0412,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0413,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0414,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0415,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0416,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0417,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0418,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0419,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0420,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0421,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0422,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0423,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0424,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0425,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0426,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0427,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0428,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0429,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0430,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0431,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0432,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0433,0.6,60000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0434,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0435,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0436,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0437,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0438,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0439,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0440,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0441,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0442,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0443,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0444,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0445,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0446,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0447,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0448,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0449,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0450,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0451,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0452,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0453,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0454,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0455,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0456,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0457,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0458,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0459,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0460,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0461,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0462,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0463,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0464,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0465,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0466,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0467,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0468,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0469,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0470,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0471,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0472,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0473,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0474,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0475,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0476,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0477,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0478,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0479,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0480,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0481,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0482,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0483,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0484,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0485,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0486,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0487,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0488,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0489,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0490,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0491,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0492,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0493,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0494,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0495,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0496,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0497,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0498,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0499,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0500,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0501,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0502,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0503,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0504,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0505,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0506,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0507,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0508,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0509,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0510,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0511,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0512,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0513,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0514,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0515,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0516,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0517,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0518,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0519,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0520,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0521,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0522,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0523,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0524,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0525,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0526,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0527,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0528,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0529,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0530,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0531,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0532,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0533,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0534,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0535,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0536,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Rejection
+A0537,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0538,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0539,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0540,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0541,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0542,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0543,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0544,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0545,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0546,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0547,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0548,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0549,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0550,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0551,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0552,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0553,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0554,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0555,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0556,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0557,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0558,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0559,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0560,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0561,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0562,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0563,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0564,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0565,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0566,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0567,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0568,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0569,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0570,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0571,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0572,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0573,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0574,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0575,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0576,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0577,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0578,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0579,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0580,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0581,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0582,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0583,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0584,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0585,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0586,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0587,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0588,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0589,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0590,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0591,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0592,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0593,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0594,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0595,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0596,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0597,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0598,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0599,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0600,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0601,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0602,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0603,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0604,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0605,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0606,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0607,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0608,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0609,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0610,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0611,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0612,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0613,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0614,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0615,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0616,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0617,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0618,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0619,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0620,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0621,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0622,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0623,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0624,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0625,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0626,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0627,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0628,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0629,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0630,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0631,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0632,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0633,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0634,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0635,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0636,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0637,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0638,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0639,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0640,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0641,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0642,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0643,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0644,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0645,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0646,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0647,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0648,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0649,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0650,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0651,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0652,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0653,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0654,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0655,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0656,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0657,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0658,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0659,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0660,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0661,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0662,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0663,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0664,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0665,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0666,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0667,0.5714285714285714,60001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0668,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0669,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0670,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0671,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0672,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0673,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0674,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0675,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Rejection
+A0676,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0677,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0678,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0679,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0680,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0681,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0682,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0683,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0684,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0685,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0686,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0687,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0688,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0689,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0690,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0691,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0692,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0693,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0694,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0695,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0696,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0697,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0698,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0699,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0700,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0701,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0702,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0703,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0704,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0705,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0706,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0707,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0708,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0709,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0710,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0711,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0712,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0713,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0714,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0715,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0716,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0717,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0718,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0719,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0720,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0721,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0722,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0723,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0724,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0725,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0726,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0727,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0728,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0729,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0730,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0731,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0732,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0733,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0734,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0735,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0736,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0737,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0738,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0739,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0740,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0741,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0742,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0743,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0744,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0745,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0746,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0747,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0748,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0749,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0750,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0751,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0752,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0753,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0754,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0755,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0756,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0757,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0758,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0759,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0760,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0761,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0762,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0763,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0764,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0765,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0766,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0767,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0768,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0769,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0770,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0771,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0772,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0773,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0774,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0775,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0776,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0777,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0778,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0779,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0780,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0781,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0782,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0783,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0784,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0785,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0786,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0787,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0788,0.6666666666666667,40001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0789,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0790,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0791,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0792,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0793,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0794,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0795,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0796,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0797,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0798,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0799,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0800,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0801,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0802,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0803,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0804,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0805,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0806,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0807,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Rejection
+A0808,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0809,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0810,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0811,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0812,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0813,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0814,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0815,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0816,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0817,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0818,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0819,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0820,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0821,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0822,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0823,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0824,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0825,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0826,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0827,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0828,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0829,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0830,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0831,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0832,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0833,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0834,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0835,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0836,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0837,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0838,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0839,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0840,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0841,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0842,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0843,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0844,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0845,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0846,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0847,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0848,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0849,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0850,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0851,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0852,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0853,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0854,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0855,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0856,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0857,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0858,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0859,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0860,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0861,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0862,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0863,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0864,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0865,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0866,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0867,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0868,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0869,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0870,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0871,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0872,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0873,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0874,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0875,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0876,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0877,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0878,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0879,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0880,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0881,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0882,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0883,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0884,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0885,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0886,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0887,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0888,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0889,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0890,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0891,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0892,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0893,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0894,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0895,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0896,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0897,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0898,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0899,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0900,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0901,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0902,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0903,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0904,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0905,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0906,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0907,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0908,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0909,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0910,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0911,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0912,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0913,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0914,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0915,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0916,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0917,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0918,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0919,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0920,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0921,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0922,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0923,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0924,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0925,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0926,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0927,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0928,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0929,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0930,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0931,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0932,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0933,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0934,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0935,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0936,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0937,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0938,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0939,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0940,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0941,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0942,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0943,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0944,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0945,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0946,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0947,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0948,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0949,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0950,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0951,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0952,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0953,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0954,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0955,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0956,0.6,60000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0957,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0958,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0959,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0960,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0961,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0962,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0963,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0964,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0965,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0966,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0967,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0968,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0969,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0970,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0971,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0972,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0973,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0974,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0975,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0976,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0977,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0978,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0979,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0980,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0981,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0982,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0983,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0984,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0985,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0986,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0987,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0988,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0989,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0990,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0991,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A0992,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0993,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Approval
+A0994,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0995,0.6923076923076923,40000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0996,1.0,1,True,False,Application Received -> Document Verification -> Risk Assessment -> Rejection
+A0997,0.8181818181818181,20000,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Manual Review -> Approval
+A0998,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Rejection
+A0999,0.8,20001,False,True,Application Received -> Document Verification -> Request Missing Documents -> Document Verification -> Risk Assessment -> Approval
+A1000,1.0,0,True,False,Application Received -> Document Verification -> Risk Assessment -> Manual Review -> Approval

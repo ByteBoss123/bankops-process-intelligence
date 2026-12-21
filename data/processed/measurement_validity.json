@@ -1,0 +1,54 @@
+{
+  "o_returned_events": 23305,
+  "o_returned_logged_at_pickup_share": 0.6894,
+  "spearman_duration_vs_hands_on_work": 0.269,
+  "spearman_p": 3.130046932513986e-283,
+  "funded_cases": 17228,
+  "bfi_reliability": [
+    {
+      "scale": "Agreeableness",
+      "n_complete": 2709,
+      "alpha": 0.704,
+      "alpha_if_reverse_keying_skipped": 0.431,
+      "weakest_item": "A1",
+      "weakest_item_rest_r": 0.311,
+      "reverse_items": "A1"
+    },
+    {
+      "scale": "Conscientiousness",
+      "n_complete": 2707,
+      "alpha": 0.729,
+      "alpha_if_reverse_keying_skipped": -0.289,
+      "weakest_item": "C1",
+      "weakest_item_rest_r": 0.455,
+      "reverse_items": "C4,C5"
+    },
+    {
+      "scale": "Extraversion",
+      "n_complete": 2713,
+      "alpha": 0.761,
+      "alpha_if_reverse_keying_skipped": -0.624,
+      "weakest_item": "E5",
+      "weakest_item_rest_r": 0.455,
+      "reverse_items": "E1,E2"
+    },
+    {
+      "scale": "Neuroticism",
+      "n_complete": 2694,
+      "alpha": 0.813,
+      "alpha_if_reverse_keying_skipped": 0.813,
+      "weakest_item": "N5",
+      "weakest_item_rest_r": 0.487,
+      "reverse_items": "-"
+    },
+    {
+      "scale": "Openness",
+      "n_complete": 2726,
+      "alpha": 0.603,
+      "alpha_if_reverse_keying_skipped": -0.157,
+      "weakest_item": "O4",
+      "weakest_item_rest_r": 0.22,
+      "reverse_items": "O2,O5"
+    }
+  ]
+}

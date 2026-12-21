@@ -1,0 +1,40 @@
+{
+  "cases": 31509,
+  "outcomes": {
+    "Funded": 17228,
+    "Cancelled": 10431,
+    "Denied": 3752,
+    "Ongoing": 98
+  },
+  "application_level_variants": 102,
+  "top5_variant_coverage": 0.5346,
+  "rework_rate_any_incomplete_files": 0.4761,
+  "discovered_model": {
+    "miner": "inductive, noise 0.2",
+    "fitness": 0.9995,
+    "precision": 0.9258
+  },
+  "conformance_vs_reference": {
+    "cases_checked": 31411,
+    "token_replay_log_fitness": 0.9335,
+    "pct_traces_fully_fitting": 62.05,
+    "alignment_mean_fitness": 0.9146,
+    "deviation_moves": {
+      "unexpected A_Incomplete": 22968,
+      "unexpected A_Validating": 16901,
+      "skipped A_Validating": 169,
+      "skipped A_Complete": 147,
+      "unexpected A_Denied": 1
+    },
+    "non_fitting_cases": 15237,
+    "non_fitting_that_have_incomplete_files": 14958
+  },
+  "funded_cases_in_decomposition": 17228,
+  "decomposition_rows_with_negative_remainder": 0.0144,
+  "median_duration_days": {
+    "Cancelled": 31.61,
+    "Denied": 14.09,
+    "Funded": 14.82,
+    "Ongoing": NaN
+  }
+}

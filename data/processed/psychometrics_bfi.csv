@@ -1,0 +1,6 @@
+scale,n_complete,alpha,alpha_if_reverse_keying_skipped,weakest_item,weakest_item_rest_r,reverse_items
+Agreeableness,2709,0.704,0.431,A1,0.311,A1
+Conscientiousness,2707,0.729,-0.289,C1,0.455,"C4,C5"
+Extraversion,2713,0.761,-0.624,E5,0.455,"E1,E2"
+Neuroticism,2694,0.813,0.813,N5,0.487,-
+Openness,2726,0.603,-0.157,O4,0.22,"O2,O5"

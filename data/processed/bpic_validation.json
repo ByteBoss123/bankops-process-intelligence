@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "published size: 1,202,267 events": true,
+    "published size: 31,509 cases": true,
+    "no missing case/activity/timestamp/resource": true,
+    "event IDs unique": true,
+    "lifecycle values in XES standard set": true,
+    "A_ and O_ events are all 'complete'": true,
+    "every case starts with A_Create Application": true,
+    "timestamps within Jan 2016 - Feb 2017": true,
+    "no case has conflicting outcomes (e.g. Pending and Denied)": true
+  },
+  "info": {
+    "cases_without_terminal_state (still open at log end)": 98,
+    "resources": 149,
+    "cases with the same outcome logged twice (kept first)": 1
+  }
+}

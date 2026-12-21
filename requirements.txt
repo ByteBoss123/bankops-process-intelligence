@@ -1,6 +1,12 @@
-pm4py==2.7.23.17
-pandas
-numpy
-matplotlib
-statsmodels
-pytest
+pm4py>=2.7
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+statsmodels>=0.14
+matplotlib>=3.7
+pyarrow>=14
+duckdb>=1.0
+simpy>=4.1
+fastembed>=0.3
+anthropic>=0.40  # optional: only used when ANTHROPIC_API_KEY is set
+pytest>=7.0

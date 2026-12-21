@@ -1,0 +1,51 @@
+{
+  "sample": "funded cases created Feb-Nov 2016",
+  "n": 14776,
+  "r2": 0.2327,
+  "adj_r2": 0.2315,
+  "one_incomplete_round_pct_effect": {
+    "naive": 31.7,
+    "adjusted": 26.2,
+    "adjusted_95ci": [
+      23.4,
+      29.0
+    ]
+  },
+  "two_plus_incomplete_rounds_pct_effect": 66.0,
+  "wip_per_100_open_cases_pct_effect": 0.95,
+  "wip_95ci": [
+    0.3,
+    1.6
+  ],
+  "wip_p": 0.0040270622362141165,
+  "r2_lost_when_group_dropped": {
+    "H1 customer completeness": 0.0834,
+    "H2 bank capacity": 0.0004,
+    "H3 product mix": 0.0632
+  },
+  "diagnostics": {
+    "breusch_pagan_p": 4.1860304288000324e-70,
+    "jarque_bera_p": 0.0,
+    "residual_skew": -1.91,
+    "residual_kurtosis": 22.716,
+    "vif_numeric": {
+      "wip_100": 1.0,
+      "log_amount": 1.19,
+      "multi_offer": 1.01,
+      "submitted_online": 1.19,
+      "fraud_check": 1.0
+    }
+  },
+  "median_regression_robustness": {
+    "one_incomplete_round_pct_effect": 24.2,
+    "two_plus_rounds_pct_effect": 67.3,
+    "wip_per_100_pct_effect": 0.18,
+    "wip_p": 0.6124305852166692
+  },
+  "capacity_direct_check": {
+    "work_items": 25236,
+    "pct_change_in_(1+queue_hours)_per_100_open_cases": 2.4,
+    "p": 0.001950284700046666,
+    "controls": "day of week, hour of day, month fixed effects"
+  }
+}

@@ -1,0 +1,10 @@
+source,target,frequency,median_wait_min,mean_wait_min
+Application Received,Document Verification,1000,13.294738075,19.4904386939
+Document Verification,Risk Assessment,1000,12.978944566666666,19.397108409216667
+Risk Assessment,Approval,601,13.59360595,19.77264148596783
+Risk Assessment,Manual Review,318,36.21598311666666,52.29276096776729
+Document Verification,Request Missing Documents,214,11.870603591666669,16.970252183566977
+Request Missing Documents,Document Verification,214,403.0134042333333,461.75078114813084
+Manual Review,Approval,211,12.159025983333333,18.95407939012638
+Manual Review,Rejection,107,11.399309083333332,17.097802717445482
+Risk Assessment,Rejection,81,11.838651383333334,20.247918829218104

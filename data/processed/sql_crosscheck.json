@@ -1,0 +1,9 @@
+{
+  "outcome counts match": true,
+  "rework rate matches": true,
+  "median durations match (1e-6 days)": true,
+  "every case duration matches (1e-6 days)": true,
+  "variant count matches": true,
+  "top-10 variants match": true,
+  "resubmission waits match per case (1e-6 h)": true
+}

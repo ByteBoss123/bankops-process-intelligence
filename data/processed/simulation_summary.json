@@ -1,0 +1,125 @@
+{
+  "inputs": {
+    "arrivals_per_work_hour": 16.32,
+    "mean_service_hours": 0.237,
+    "service_cv": 2.76,
+    "offered_load_server_hours_per_hour": 3.87,
+    "share_of_validations_that_are_repeat_passes": 0.4366,
+    "validators_seen_per_day_median": 15.0,
+    "weekdays": 218,
+    "validation_jobs": 32011
+  },
+  "simulator_check_mm_c_vs_exact_erlang_c": [
+    {
+      "validators": 4,
+      "utilisation": 0.774,
+      "simulated": 0.1453,
+      "erlang_c": 0.1444,
+      "rel_error": 0.006
+    },
+    {
+      "validators": 5,
+      "utilisation": 0.774,
+      "simulated": 0.105,
+      "erlang_c": 0.106,
+      "rel_error": 0.009
+    },
+    {
+      "validators": 5,
+      "utilisation": 0.851,
+      "simulated": 0.2098,
+      "erlang_c": 0.2098,
+      "rel_error": 0.0
+    },
+    {
+      "validators": 6,
+      "utilisation": 0.774,
+      "simulated": 0.0802,
+      "erlang_c": 0.0816,
+      "rel_error": 0.017
+    }
+  ],
+  "heavy_tailed_vs_allen_cunneen_median_rel_error": 0.404,
+  "intervention_effect_by_utilisation": [
+    {
+      "validators": 4,
+      "load_multiplier": 0.6,
+      "utilisation": 0.58,
+      "as is": 0.09,
+      "50% fewer incomplete files": 0.032,
+      "reduction_pct": 64.444
+    },
+    {
+      "validators": 5,
+      "load_multiplier": 0.8,
+      "utilisation": 0.619,
+      "as is": 0.086,
+      "50% fewer incomplete files": 0.025,
+      "reduction_pct": 70.93
+    },
+    {
+      "validators": 6,
+      "load_multiplier": 1.0,
+      "utilisation": 0.645,
+      "as is": 0.084,
+      "50% fewer incomplete files": 0.017,
+      "reduction_pct": 79.762
+    },
+    {
+      "validators": 6,
+      "load_multiplier": 1.1,
+      "utilisation": 0.709,
+      "as is": 0.131,
+      "50% fewer incomplete files": 0.037,
+      "reduction_pct": 71.756
+    },
+    {
+      "validators": 5,
+      "load_multiplier": 1.0,
+      "utilisation": 0.774,
+      "as is": 0.314,
+      "50% fewer incomplete files": 0.092,
+      "reduction_pct": 70.701
+    },
+    {
+      "validators": 4,
+      "load_multiplier": 0.8,
+      "utilisation": 0.774,
+      "as is": 0.496,
+      "50% fewer incomplete files": 0.144,
+      "reduction_pct": 70.968
+    },
+    {
+      "validators": 6,
+      "load_multiplier": 1.2,
+      "utilisation": 0.774,
+      "as is": 0.266,
+      "50% fewer incomplete files": 0.043,
+      "reduction_pct": 83.835
+    },
+    {
+      "validators": 5,
+      "load_multiplier": 1.1,
+      "utilisation": 0.851,
+      "as is": 0.551,
+      "50% fewer incomplete files": 0.107,
+      "reduction_pct": 80.581
+    },
+    {
+      "validators": 5,
+      "load_multiplier": 1.2,
+      "utilisation": 0.929,
+      "as is": 1.944,
+      "50% fewer incomplete files": 0.197,
+      "reduction_pct": 89.866
+    },
+    {
+      "validators": 4,
+      "load_multiplier": 1.0,
+      "utilisation": 0.967,
+      "as is": 4.722,
+      "50% fewer incomplete files": 0.453,
+      "reduction_pct": 90.407
+    }
+  ]
+}

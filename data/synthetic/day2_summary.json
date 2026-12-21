@@ -1,0 +1,56 @@
+{
+  "cases": 1000,
+  "events": 4746,
+  "distinct_variants": 15,
+  "top3_variant_coverage": 0.747,
+  "median_case_duration_min": 177.5,
+  "mean_case_duration_min": 286.6,
+  "rework_rate": 0.181,
+  "manual_review_rate": 0.318,
+  "approval_rate": 0.812,
+  "discovered_model_fitness": 1.0,
+  "discovered_model_precision": 0.999,
+  "top_activity_by_total_time": "Document Verification",
+  "top_activity_share_of_time": 0.5201,
+  "resubmission_wait_share_of_case_time": 0.3448,
+  "conformance": {
+    "token_replay_log_fitness": 0.9656,
+    "token_replay_pct_fitting_traces": 81.9,
+    "alignment_avg_fitness": 0.9612,
+    "conforming_cases": 819,
+    "non_conforming_cases": 181,
+    "non_conforming_that_are_rework": 181,
+    "deviation_moves": {
+      "unexpected 'Request Missing Documents'": 214,
+      "unexpected 'Document Verification'": 214
+    }
+  },
+  "duration_comparisons": [
+    {
+      "group": "rework",
+      "n_with": 181,
+      "n_without": 819,
+      "median_with_min": 704.6,
+      "median_without_min": 158.0,
+      "median_diff_min": 546.6,
+      "median_diff_95ci": [
+        508.3,
+        593.2
+      ],
+      "mann_whitney_p": 9.006617979587244e-97
+    },
+    {
+      "group": "manual_review",
+      "n_with": 318,
+      "n_without": 682,
+      "median_with_min": 275.1,
+      "median_without_min": 147.7,
+      "median_diff_min": 127.5,
+      "median_diff_95ci": [
+        113.1,
+        144.2
+      ],
+      "mann_whitney_p": 4.6150986275091754e-70
+    }
+  ]
+}

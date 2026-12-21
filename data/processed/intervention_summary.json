@@ -1,0 +1,131 @@
+{
+  "load_shock_did": {
+    "n": 11589,
+    "median_days": {
+      "pre_no_rework": 10.9,
+      "pre_rework": 15.63,
+      "post_no_rework": 12.17,
+      "post_rework": 17.9
+    },
+    "did_pct_effect": -3.94,
+    "did_95ci": [
+      -11.44,
+      4.18
+    ],
+    "did_p": 0.33145356410693316,
+    "post_pct_effect_on_no_rework_cases": 15.41,
+    "rework_share_pre_post": [
+      0.698,
+      0.748
+    ],
+    "se": "clustered by creation week"
+  },
+  "event_study": {
+    "pre_trend_joint_f_p": 0.39593269633550454,
+    "months": [
+      {
+        "month": "2016-02",
+        "coef": -4.41,
+        "lo": -17.72,
+        "hi": 11.04
+      },
+      {
+        "month": "2016-03",
+        "coef": -9.81,
+        "lo": -23.08,
+        "hi": 5.76
+      },
+      {
+        "month": "2016-04",
+        "coef": -1.46,
+        "lo": -18.05,
+        "hi": 18.49
+      },
+      {
+        "month": "2016-05",
+        "coef": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      {
+        "month": "2016-06",
+        "coef": -2.52,
+        "lo": -19.63,
+        "hi": 18.23
+      },
+      {
+        "month": "2016-07",
+        "coef": -12.74,
+        "lo": -27.95,
+        "hi": 5.68
+      },
+      {
+        "month": "2016-08",
+        "coef": -6.6,
+        "lo": -23.52,
+        "hi": 14.08
+      },
+      {
+        "month": "2016-09",
+        "coef": -10.8,
+        "lo": -25.13,
+        "hi": 6.29
+      },
+      {
+        "month": "2016-10",
+        "coef": -2.8,
+        "lo": -17.98,
+        "hi": 15.2
+      },
+      {
+        "month": "2016-11",
+        "coef": -7.93,
+        "lo": -24.86,
+        "hi": 12.82
+      }
+    ]
+  },
+  "ab_test_design": {
+    "baseline_rework_rate": 0.4757,
+    "sd_log_duration_funded": 0.6176,
+    "applications_per_month": 2694,
+    "sample_sizes": [
+      {
+        "outcome": "rework rate",
+        "detectable_effect": "-2 pp",
+        "n_per_arm": 9764,
+        "weeks_needed": 31.5
+      },
+      {
+        "outcome": "rework rate",
+        "detectable_effect": "-5 pp",
+        "n_per_arm": 1554,
+        "weeks_needed": 5.0
+      },
+      {
+        "outcome": "rework rate",
+        "detectable_effect": "-10 pp",
+        "n_per_arm": 383,
+        "weeks_needed": 1.2
+      },
+      {
+        "outcome": "funded-case duration",
+        "detectable_effect": "-3%",
+        "n_per_arm": 11737,
+        "weeks_needed": 37.9
+      },
+      {
+        "outcome": "funded-case duration",
+        "detectable_effect": "-5%",
+        "n_per_arm": 4140,
+        "weeks_needed": 13.4
+      },
+      {
+        "outcome": "funded-case duration",
+        "detectable_effect": "-10%",
+        "n_per_arm": 983,
+        "weeks_needed": 3.2
+      }
+    ]
+  }
+}

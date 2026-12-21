@@ -1,0 +1,6 @@
+phase,column,median_hours,mean_hours,share_of_total_time
+Application to first offer sent (bank + applicant call),prep_to_offer_hours,20.724468055555555,33.838509180065394,0.0778465251507661
+Offer sent to offer logged as returned (customer + intake pick-up),offer_return_wait_hours,186.91092111111112,236.72855748166745,0.5446012856487665
+Incomplete files to next validation (customer + pick-up),resubmission_wait_hours,4.763515972222223,57.04740196617909,0.13123929273344664
+Remaining time (validation passes to final decision),other_hours,73.71195527777778,107.0678645209349,0.24631289646702068
+Hands-on bank work (W_ start->suspend/complete),bank_active_hours,0.5567756944563653,0.923972775729587,0.0021256276256647264

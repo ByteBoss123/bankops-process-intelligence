@@ -1,0 +1,39 @@
+validators,load_multiplier,scenario,utilisation,mean_wait_hours,p90_wait_hours,allen_cunneen_wait_hours
+4,0.6,as is,0.58,0.09,0.258,0.16
+4,0.6,50% fewer incomplete files,0.454,0.032,0.053,0.062
+4,0.8,as is,0.774,0.496,1.449,0.623
+4,0.8,50% fewer incomplete files,0.605,0.144,0.369,0.19
+4,1.0,as is,0.967,4.722,11.49,7.298
+4,1.0,50% fewer incomplete files,0.756,0.453,1.511,0.546
+4,1.1,50% fewer incomplete files,0.832,0.902,2.603,0.997
+4,1.2,50% fewer incomplete files,0.908,1.555,4.625,2.221
+5,0.6,as is,0.464,0.015,0.0,0.039
+5,0.6,50% fewer incomplete files,0.363,0.004,0.0,0.013
+5,0.8,as is,0.619,0.086,0.217,0.14
+5,0.8,50% fewer incomplete files,0.484,0.025,0.026,0.046
+5,1.0,as is,0.774,0.314,0.994,0.457
+5,1.0,50% fewer incomplete files,0.605,0.092,0.239,0.126
+5,1.1,as is,0.851,0.551,1.737,0.905
+5,1.1,50% fewer incomplete files,0.666,0.107,0.316,0.199
+5,1.2,as is,0.929,1.944,5.375,2.378
+5,1.2,50% fewer incomplete files,0.726,0.197,0.634,0.314
+6,0.6,as is,0.387,0.003,0.0,0.01
+6,0.6,50% fewer incomplete files,0.303,0.001,0.0,0.003
+6,0.8,as is,0.516,0.021,0.02,0.039
+6,0.8,50% fewer incomplete files,0.403,0.006,0.0,0.012
+6,1.0,as is,0.645,0.084,0.212,0.122
+6,1.0,50% fewer incomplete files,0.504,0.017,0.002,0.035
+6,1.1,as is,0.709,0.131,0.334,0.206
+6,1.1,50% fewer incomplete files,0.555,0.037,0.069,0.056
+6,1.2,as is,0.774,0.266,0.814,0.352
+6,1.2,50% fewer incomplete files,0.605,0.043,0.115,0.087
+8,0.6,as is,0.29,0.0,0.0,0.001
+8,0.6,50% fewer incomplete files,0.227,0.0,0.0,0.0
+8,0.8,as is,0.387,0.001,0.0,0.003
+8,0.8,50% fewer incomplete files,0.303,0.0,0.0,0.001
+8,1.0,as is,0.484,0.007,0.0,0.012
+8,1.0,50% fewer incomplete files,0.378,0.001,0.0,0.003
+8,1.1,as is,0.532,0.012,0.0,0.022
+8,1.1,50% fewer incomplete files,0.416,0.002,0.0,0.005
+8,1.2,as is,0.58,0.017,0.018,0.037
+8,1.2,50% fewer incomplete files,0.454,0.004,0.0,0.008
