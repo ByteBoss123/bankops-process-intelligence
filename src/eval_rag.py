@@ -135,7 +135,11 @@ def main():
         "retrieval_misses": [{"q": r["question"], "gold": r["gold"], "got": r["top3"]} for r in proc_rows if not r["hit1"]],
         "example_case_answer": case_rows[0]["answer"],
     }
-    res["all_answers"] = [{k: v for k, v in r.items() if k != "_res"} for r in case_rows + proc_rows]
+    res["all_answers"] = [{**{k: v for k, v in r.items() if k != "_res"},
+                           "blocked_draft": r["_res"].get("blocked_draft"),
+                           "unsupported": r["_res"].get("check", {}).get("unsupported_numbers")}
+                          for r in case_rows + proc_rows]
+    res["generation_errors"] = sum(r["_res"].get("kind") == "error" for r in case_rows + proc_rows)
     (PROC / "rag_eval.json").write_text(json.dumps(res, indent=2))
     print(json.dumps(res, indent=2))
 

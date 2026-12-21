@@ -177,10 +177,12 @@ class Assistant:
             return {"answer": f"Blocked: generation failed ({type(exc).__name__}: {exc})", "kind": "error",
                     "sources": [d["id"] for d in docs], "grounded": False, "evidence": docs}
         check = grounding_check(answer, docs)
+        draft = answer
         if not check["grounded"]:
             answer = "Blocked: the draft answer contained claims not found in the evidence."
         return {"answer": answer, "kind": "case" if m else "process", "sources": [d["id"] for d in docs],
-                "grounded": check["grounded"], "check": check, "evidence": docs}
+                "grounded": check["grounded"], "check": check, "evidence": docs,
+                "blocked_draft": None if check["grounded"] else draft}
 
 
 # ---------------------------------------------------------------- generation
@@ -210,7 +212,8 @@ def llm_answer(question, docs):  # pragma: no cover - needs an API key
                "written. Cite card ids in square brackets, e.g. [time_split]. If the evidence does not answer "
                "the question, say so.",
         messages=[{"role": "user", "content": f"Evidence:\n{evidence}\n\nQuestion: {question}"}])
-    return msg.content[0].text
+    # Responses can start with a thinking block; keep only the text blocks.
+    return "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
 
 
 # ---------------------------------------------------------------- grounding
